@@ -2,7 +2,7 @@
  * Inline icons, ported verbatim from the Figma Make source, except the social
  * brand icons (Instagram, TikTok, Spotify, Substack, Strava, Letterboxd, Goodreads, Discord), which come from
  * Simple Icons (CC0), Brawl Stars, which comes from Arcticons (see `BrawlStarsIcon`), and
- * Beli, which comes from Lucide (see `BeliIcon`).
+ * Beli and Latent, which come from Lucide (see `BeliIcon` and `LatentIcon`).
  * All use `currentColor` so they inherit text color from their container.
  */
 import { useId } from 'react'
@@ -143,6 +143,28 @@ export const BeliIcon = ({ size = 20 }: { size?: number }) => (
     <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
     <path d="M7 2v20" />
     <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+  </svg>
+)
+
+/**
+ * "timer" from Lucide (https://lucide.dev), ISC license. Stands in for Latent, a focus
+ * timer app that neither Simple Icons nor Arcticons draws. Outline, like `BeliIcon`.
+ */
+export const LatentIcon = ({ size = 20 }: { size?: number }) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <line x1="10" x2="14" y1="2" y2="2" />
+    <line x1="12" x2="15" y1="14" y2="11" />
+    <circle cx="12" cy="14" r="8" />
   </svg>
 )
 

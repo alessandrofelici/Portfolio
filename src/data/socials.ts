@@ -6,6 +6,7 @@ import {
   GithubIcon,
   GoodreadsIcon,
   InstagramIcon,
+  LatentIcon,
   LetterboxdIcon,
   LinkedinIcon,
   SpotifyIcon,
@@ -69,6 +70,11 @@ export const socials: Social[] = [
     name: 'Beli',
     href: 'https://beliapp.co/profile/alessandrofelici',
     icon: BeliIcon,
+  },
+  {
+    name: 'Latent',
+    href: 'https://trylatent.co/i/Y43VPZ',
+    icon: LatentIcon,
   },
   { name: 'LinkedIn', href: profile.linkedin, icon: LinkedinIcon },
   {
